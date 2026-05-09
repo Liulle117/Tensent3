@@ -1,0 +1,10 @@
+cd D:\Project\Tencent2
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/Liulle117/Tencent2.git
+git push -u origin main
+
+
+git clone https://github.com/Liulle117/Tencent2.git
+git pull
