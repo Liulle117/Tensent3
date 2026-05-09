@@ -1,0 +1,101 @@
+{
+  "frames_seen": 984,
+  "all_skill_buffs": [
+    10000,
+    10010,
+    11001,
+    11010,
+    90015,
+    90019,
+    133001,
+    133250,
+    133260,
+    801100
+  ],
+  "all_mark_max_layers": {},
+  "heroes": {
+    "133": {
+      "hero_id": 133,
+      "skill_buffs": [
+        11001,
+        11010,
+        90015,
+        90019,
+        133001,
+        133250,
+        133260,
+        801100
+      ],
+      "mark_max_layers": {},
+      "passive_skill_ids": [
+        13311
+      ],
+      "sample_frames": [
+        {
+          "frame_no": 56,
+          "skill_buffs": [
+            90015,
+            133001
+          ],
+          "marks": []
+        },
+        {
+          "frame_no": 56,
+          "skill_buffs": [
+            90015,
+            133001
+          ],
+          "marks": []
+        },
+        {
+          "frame_no": 62,
+          "skill_buffs": [
+            90015,
+            133001
+          ],
+          "marks": []
+        },
+        {
+          "frame_no": 62,
+          "skill_buffs": [
+            90015,
+            133001
+          ],
+          "marks": []
+        },
+        {
+          "frame_no": 68,
+          "skill_buffs": [
+            90015,
+            133001
+          ],
+          "marks": []
+        },
+        {
+          "frame_no": 68,
+          "skill_buffs": [
+            90015,
+            133001
+          ],
+          "marks": []
+        },
+        {
+          "frame_no": 74,
+          "skill_buffs": [
+            90015,
+            133001
+          ],
+          "marks": []
+        },
+        {
+          "frame_no": 74,
+          "skill_buffs": [
+            90015,
+            133001
+          ],
+          "marks": []
+        }
+      ]
+    }
+  }
+}
